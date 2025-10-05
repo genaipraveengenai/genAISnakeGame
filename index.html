@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Snake Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1 class="game-title">🐍 AI SNAKE GAME</h1>
+            <div class="game-stats">
+                <div class="stat">
+                    <span class="stat-label">Score:</span>
+                    <span class="stat-value" id="score">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">High Score:</span>
+                    <span class="stat-value" id="highScore">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-area">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            
+            <div class="game-overlay" id="gameOverlay">
+                <div class="overlay-content">
+                    <h2 id="overlayTitle">🎮 Ready to Play?</h2>
+                    <p id="overlayMessage">Use arrow keys or WASD to control the snake</p>
+                    <button class="game-button" id="startButton">Start Game</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-controls">
+            <div class="control-section">
+                <h3>Controls</h3>
+                <div class="controls-grid">
+                    <div class="control-key">↑</div>
+                    <div class="control-info">
+                        <div class="control-key">←</div>
+                        <div class="control-key">↓</div>
+                        <div class="control-key">→</div>
+                    </div>
+                </div>
+                <p>Or use WASD keys</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
